@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 92" fill="none">
+  <!-- Traditional Tamil Vilakku / Diya -->
+  <defs>
+    <radialGradient id="fg" cx="50%" cy="62%" r="55%">
+      <stop offset="0" stop-color="#fff8d6"/>
+      <stop offset=".45" stop-color="#f2b84b"/>
+      <stop offset="1" stop-color="#c96f16"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8c6222"/>
+      <stop offset=".35" stop-color="#f2dfb1"/>
+      <stop offset=".7" stop-color="#c99b42"/>
+      <stop offset="1" stop-color="#6e4a18"/>
+    </linearGradient>
+  </defs>
+  <circle cx="55" cy="24" r="18" fill="#f2b84b" opacity=".22"/>
+  <path d="M55 6c-3 8-9 14-9 22 0 5.5 4 9.5 9 9.5s9-4 9-9.5C64 20 58 14 55 6Z" fill="url(#fg)" stroke="#b86b15" stroke-width=".9"/>
+  <path d="M55 18c-1.8 4-3.8 6.5-3.8 10 0 2.4 1.7 4 3.8 4s3.8-1.6 3.8-4c0-3.5-2-6-3.8-10Z" fill="#fffdf0"/>
+  <path d="M22 44c8 12 20 18 33 18s25-6 33-18c-9 4-20 6-33 6s-24-2-33-6Z" fill="url(#bg)" stroke="#6e4a18" stroke-width="1.2" stroke-linejoin="round"/>
+  <ellipse cx="55" cy="44" rx="33" ry="6.5" fill="#4a2c1d" stroke="#d4ad5c" stroke-width="1.2"/>
+  <ellipse cx="55" cy="43.5" rx="22" ry="3.2" fill="#6f4530" opacity=".7"/>
+  <path d="M49 61h12l2 14H47l2-14Z" fill="url(#bg)" stroke="#6e4a18" stroke-width="1.1"/>
+  <path d="M35 79c0-3 9-5 20-5s20 2 20 5l4 5H31l4-5Z" fill="url(#bg)" stroke="#6e4a18" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M12 86h86" stroke="#b08438" stroke-width="1" stroke-linecap="round" opacity=".55"/>
+  <circle cx="55" cy="44" r="1.6" fill="#f2dfb1"/>
+</svg>

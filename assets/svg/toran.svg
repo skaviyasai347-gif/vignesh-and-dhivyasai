@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 96" fill="none">
+  <!-- Traditional South Indian Mango Leaf & Marigold Toran -->
+  <path d="M0 6h480" stroke="#5d3622" stroke-width="4"/>
+  <path d="M0 9h480" stroke="#d4ad5c" stroke-width="1.5"/>
+  <!-- Draped swags -->
+  <g stroke="#b86b15" stroke-width=".9">
+    <path d="M0 10C40 46 80 46 120 10c40 36 80 36 120 0 40 36 80 36 120 0 40 36 80 36 120 0" fill="none" stroke="#c96f16" stroke-width="2"/>
+  </g>
+  <!-- Mango leaves row -->
+  <g fill="#5b7232" stroke="#39491f" stroke-width=".8">
+    <path d="M20 8c-6 14-8 28 0 40 8-12 6-26 0-40Z"/>
+    <path d="M60 8c-6 16-8 32 0 46 8-14 6-30 0-46Z"/>
+    <path d="M100 8c-6 14-8 28 0 40 8-12 6-26 0-40Z"/>
+    <path d="M140 8c-6 14-8 28 0 40 8-12 6-26 0-40Z"/>
+    <path d="M180 8c-6 16-8 32 0 46 8-14 6-30 0-46Z"/>
+    <path d="M220 8c-6 14-8 28 0 40 8-12 6-26 0-40Z"/>
+    <path d="M260 8c-6 14-8 28 0 40 8-12 6-26 0-40Z"/>
+    <path d="M300 8c-6 16-8 32 0 46 8-14 6-30 0-46Z"/>
+    <path d="M340 8c-6 14-8 28 0 40 8-12 6-26 0-40Z"/>
+    <path d="M380 8c-6 14-8 28 0 40 8-12 6-26 0-40Z"/>
+    <path d="M420 8c-6 16-8 32 0 46 8-14 6-30 0-46Z"/>
+    <path d="M460 8c-6 14-8 28 0 40 8-12 6-26 0-40Z"/>
+  </g>
+  <!-- Hanging Jasmine & Marigold tassels -->
+  <g>
+    <path d="M0 10v52M120 10v64M240 10v72M360 10v64M480 10v52" stroke="#d4ad5c" stroke-width="1.2"/>
+    <!-- Left -->
+    <circle cx="0" cy="22" r="5" fill="#f6eedf"/><circle cx="0" cy="34" r="6" fill="#e68a1f"/><circle cx="0" cy="46" r="5" fill="#f5b72f"/><circle cx="0" cy="58" r="5.5" fill="#d96b14"/>
+    <!-- 120 -->
+    <circle cx="120" cy="20" r="5.5" fill="#e68a1f"/><circle cx="120" cy="33" r="6" fill="#f6eedf"/><circle cx="120" cy="46" r="6" fill="#f5b72f"/><circle cx="120" cy="59" r="6.5" fill="#d96b14"/><path d="M120 66l-5 14h10l-5-14Z" fill="#6a2e16"/>
+    <!-- Center 240 -->
+    <circle cx="240" cy="18" r="6" fill="#f5b72f"/><circle cx="240" cy="32" r="6.5" fill="#e68a1f"/><circle cx="240" cy="46" r="6" fill="#f6eedf"/><circle cx="240" cy="60" r="7" fill="#d96b14"/><path d="M240 68l-6 18h12l-6-18Z" fill="#6a2e16"/><circle cx="240" cy="87" r="3" fill="#d4ad5c"/>
+    <!-- 360 -->
+    <circle cx="360" cy="20" r="5.5" fill="#e68a1f"/><circle cx="360" cy="33" r="6" fill="#f6eedf"/><circle cx="360" cy="46" r="6" fill="#f5b72f"/><circle cx="360" cy="59" r="6.5" fill="#d96b14"/><path d="M360 66l-5 14h10l-5-14Z" fill="#6a2e16"/>
+    <!-- Right -->
+    <circle cx="480" cy="22" r="5" fill="#f6eedf"/><circle cx="480" cy="34" r="6" fill="#e68a1f"/><circle cx="480" cy="46" r="5" fill="#f5b72f"/><circle cx="480" cy="58" r="5.5" fill="#d96b14"/>
+  </g>
+  <!-- Top marigold beads -->
+  <g>
+    <circle cx="40" cy="10" r="6" fill="#f5b72f"/><circle cx="80" cy="10" r="6" fill="#e68a1f"/>
+    <circle cx="160" cy="10" r="6" fill="#f5b72f"/><circle cx="200" cy="10" r="6" fill="#e68a1f"/>
+    <circle cx="280" cy="10" r="6" fill="#e68a1f"/><circle cx="320" cy="10" r="6" fill="#f5b72f"/>
+    <circle cx="400" cy="10" r="6" fill="#e68a1f"/><circle cx="440" cy="10" r="6" fill="#f5b72f"/>
+    <!-- Swag garlands -->
+    <circle cx="32" cy="29" r="5" fill="#f5b72f"/><circle cx="60" cy="36" r="5.5" fill="#d96b14"/><circle cx="88" cy="29" r="5" fill="#f5b72f"/>
+    <circle cx="152" cy="29" r="5" fill="#f5b72f"/><circle cx="180" cy="36" r="5.5" fill="#d96b14"/><circle cx="208" cy="29" r="5" fill="#f5b72f"/>
+    <circle cx="272" cy="29" r="5" fill="#f5b72f"/><circle cx="300" cy="36" r="5.5" fill="#d96b14"/><circle cx="328" cy="29" r="5" fill="#f5b72f"/>
+    <circle cx="392" cy="29" r="5" fill="#f5b72f"/><circle cx="420" cy="36" r="5.5" fill="#d96b14"/><circle cx="448" cy="29" r="5" fill="#f5b72f"/>
+  </g>
+</svg>

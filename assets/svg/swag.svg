@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 44" fill="none">
+  <path d="M8 10C48 34 88 34 128 10c32 22 72 22 104 0 40 24 80 24 120 0" stroke="#9e6216" stroke-width="1.2" fill="none"/>
+  <!-- Marigold beads & mango leaves -->
+  <g>
+    <circle cx="24" cy="18" r="5" fill="#e68a1f"/><circle cx="40" cy="25" r="5.5" fill="#f5b72f"/><circle cx="56" cy="28" r="6" fill="#d96b14"/><circle cx="72" cy="28" r="6" fill="#f5b72f"/><circle cx="88" cy="25" r="5.5" fill="#e68a1f"/><circle cx="104" cy="18" r="5" fill="#f5b72f"/>
+    <circle cx="144" cy="18" r="5" fill="#e68a1f"/><circle cx="160" cy="24" r="5.5" fill="#f5b72f"/><circle cx="180" cy="26" r="6.5" fill="#d96b14"/><circle cx="200" cy="24" r="5.5" fill="#f5b72f"/><circle cx="216" cy="18" r="5" fill="#e68a1f"/>
+    <circle cx="256" cy="18" r="5" fill="#f5b72f"/><circle cx="272" cy="25" r="5.5" fill="#e68a1f"/><circle cx="288" cy="28" r="6" fill="#f5b72f"/><circle cx="304" cy="28" r="6" fill="#d96b14"/><circle cx="320" cy="25" r="5.5" fill="#f5b72f"/><circle cx="336" cy="18" r="5" fill="#e68a1f"/>
+    <path d="M128 10l-4 14 4 4 4-4-4-14Z" fill="#5e6e35" stroke="#3f4b21" stroke-width=".8"/>
+    <path d="M232 10l-4 14 4 4 4-4-4-14Z" fill="#5e6e35" stroke="#3f4b21" stroke-width=".8"/>
+    <circle cx="180" cy="37" r="3" fill="#4a2c1d" stroke="#d4ad5c" stroke-width="1"/>
+  </g>
+</svg>
